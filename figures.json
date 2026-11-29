@@ -1,0 +1,174 @@
+{
+  "edition": "news-image-20261128",
+  "note": "Single registry of every figure printed on entry.png. draw.py reads this file at build time and the numbers strip is composed from it; the audit never exits nonzero.",
+  "figures": [
+    {
+      "key": "russia_drone_claim",
+      "value": 1246,
+      "unit": "drones",
+      "display": "1,246",
+      "role": "DRONES DOWNED IN ONE NIGHT",
+      "context": "Russia's defence ministry, reported 28 Nov",
+      "keywords": [
+        "Russia",
+        "defence ministry"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "ukraine_killed",
+      "value": 10,
+      "unit": "deaths",
+      "display": "10",
+      "role": "KILLED IN UKRAINE",
+      "context": "civilian deaths reported on 28 Nov",
+      "keywords": [
+        "Ukraine",
+        "killed across Ukraine"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "kunar_students_killed",
+      "value": 10,
+      "unit": "deaths",
+      "display": "10",
+      "role": "KILLED IN KUNAR",
+      "context": "depot blast by a school; AP, CNN",
+      "keywords": [
+        "Kunar",
+        "school"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "kunar_injured",
+      "value": 110,
+      "unit": "injured",
+      "display": "110",
+      "role": "INJURED",
+      "context": "most of them children; Taliban ministry",
+      "keywords": [
+        "Kunar",
+        "school"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "ecuador_flood_dead",
+      "value": 34,
+      "unit": "flood deaths",
+      "display": "34",
+      "role": "DEAD IN ECUADOR",
+      "context": "El Nino rains since late August",
+      "keywords": [
+        "Ecuador",
+        "El Nino"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "itlos_judges_for",
+      "value": 18,
+      "unit": "judges",
+      "display": "18–3",
+      "role": "TRIBUNAL VOTE",
+      "context": "ITLOS rejects Argentina's bid",
+      "keywords": [
+        "ITLOS",
+        "tribunal"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "itlos_judges_against",
+      "value": 3,
+      "unit": "judges",
+      "display": "18–3",
+      "role": "TRIBUNAL VOTE",
+      "context": "ITLOS rejects Argentina's bid",
+      "keywords": [
+        "ITLOS",
+        "tribunal"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "sea_lion_project",
+      "value": 2.1,
+      "unit": "usd_bn",
+      "display": "$2.1bn",
+      "role": "SEA LION OIL PROJECT",
+      "context": "Navitas and Rockhopper, off the Falklands",
+      "keywords": [
+        "Sea Lion",
+        "oil project"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "dangote_valuation",
+      "value": 47,
+      "unit": "usd_bn",
+      "display": "$47bn",
+      "role": "DANGOTE VALUATION",
+      "context": "Africa's biggest listing, Lagos",
+      "keywords": [
+        "Dangote",
+        "refinery"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "black_friday_online",
+      "value": 13.1,
+      "unit": "usd_bn",
+      "display": "$13.1bn",
+      "role": "US ONLINE SPEND",
+      "context": "Black Friday, Adobe Analytics",
+      "keywords": [
+        "Black Friday",
+        "Adobe"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "ukraine_drones_shot",
+      "value": 141,
+      "unit": "drones",
+      "display": "141",
+      "role": "UKRAINIAN CLAIM",
+      "context": "of 162 Russian drones downed, 28 Nov",
+      "keywords": [
+        "Kyiv",
+        "air force"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "russia_drones_launched",
+      "value": 162,
+      "unit": "drones",
+      "display": "162",
+      "role": "RUSSIAN DRONES SENT",
+      "context": "overnight on 28 Nov, Kyiv's count",
+      "keywords": [
+        "launched overnight"
+      ],
+      "superseded": []
+    },
+    {
+      "key": "prev_edition_drones",
+      "value": 155,
+      "unit": "drones",
+      "display": "155",
+      "role": "PREVIOUS EDITION",
+      "context": "Russia's 27 Nov attack on Ukraine",
+      "keywords": [
+        "27 NOV",
+        "previous"
+      ],
+      "superseded": []
+    }
+  ]
+}
